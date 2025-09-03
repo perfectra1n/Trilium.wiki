@@ -12,4 +12,4 @@ config:
 
 | With ELK off | With ELK on |
 | --- | --- |
-| ![](ELK%20layout_ELK%20off.svg) | ![](ELK%20layout_ELK%20on.svg) |
+| ![](ELK layout_ELK off.svg) | ![](ELK layout_ELK on.svg) |

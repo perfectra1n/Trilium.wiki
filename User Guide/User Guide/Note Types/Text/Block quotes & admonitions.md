@@ -19,7 +19,7 @@ From a functional point of view, admonitions act very similarly to a block quote
 
 In the <a class="reference-link" href="Formatting%20toolbar.md">Formatting toolbar</a>:
 
-![](1_Block%20quotes%20&%20admonitions.png)
+![](1_Block quotes & admonitions.png)
 
 It's possible to insert an admonition simply by typing:
 

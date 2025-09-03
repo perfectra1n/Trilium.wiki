@@ -3,7 +3,7 @@
 
 Originally, Trilium Notes considered the macOS build unsupported. TriliumNext commits to make the experience on macOS as good as possible.
 
-if you find any platform-specific issues, feel free to [report them](Troubleshooting/Reporting%20issues.md).
+if you find any platform-specific issues, feel free to [report them](Troubleshooting/Reporting issues.md).
 
 ## Translation / localisation support
 
@@ -21,7 +21,7 @@ Common request is to allow multiple users collaborate, share notes etc. So far I
 
 ## How to open multiple documents in one Trilium instance
 
-This is normally not supported - one Trilium process can open only a single instance of a [database](Advanced%20Usage/Database.md). However, you can run two Trilium processes (from one installation), each connected to a separate document. To achieve this, you need to set a location for the [data directory](Installation%20%26%20Setup/Data%20directory.md) in the `TRILIUM_DATA_DIR` environment variable and separate port on `TRILIUM_PORT` environment variable. How to do that depends on the platform, in Unix-based systems you can achieve that by running command such as this:
+This is normally not supported - one Trilium process can open only a single instance of a [database](Advanced Usage/Database.md). However, you can run two Trilium processes (from one installation), each connected to a separate document. To achieve this, you need to set a location for the [data directory](Installation & Setup/Data directory.md) in the `TRILIUM_DATA_DIR` environment variable and separate port on `TRILIUM_PORT` environment variable. How to do that depends on the platform, in Unix-based systems you can achieve that by running command such as this:
 
 ```
 TRILIUM_DATA_DIR=/home/me/path/to/data/dir TRILIUM_PORT=12345 trilium 
@@ -39,21 +39,21 @@ These general purpose sync apps are not suitable to sync database files which ar
 SqliteError: database disk image is malformed
 ```
 
-The only supported way to sync Trilium's data across the network is to use a [sync/web server](Installation%20%26%20Setup/Synchronization.md).
+The only supported way to sync Trilium's data across the network is to use a [sync/web server](Installation & Setup/Synchronization.md).
 
 ## Why database instead of flat files?
 
-Trilium stores notes in a [database](Advanced%20Usage/Database.md) which is an SQLite database. People often ask why doesn't Trilium rather use flat files for note storage - it's fair question since flat files are easily interoperable, work with SCM/git etc.
+Trilium stores notes in a [database](Advanced Usage/Database.md) which is an SQLite database. People often ask why doesn't Trilium rather use flat files for note storage - it's fair question since flat files are easily interoperable, work with SCM/git etc.
 
 Short answer is that file systems are simply not powerful enough for what we want to achieve with Trilium. Using filesystem would mean fewer features with probably more problems.
 
 More detailed answer:
 
-*   [clones](Basic%20Concepts%20and%20Features/Notes/Cloning%20Notes.md) are what you might call "hard directory link" in filesystem lingo, but this concept is not implemented in any filesystem
+*   [clones](Basic Concepts and Features/Notes/Cloning Notes.md) are what you might call "hard directory link" in filesystem lingo, but this concept is not implemented in any filesystem
 *   filesystems make a distinction between directory and file while there's intentionally no such difference in Trilium
 *   files are stored in no particular order and user can't change this
-*   Trilium allows storing note [attributes](Advanced%20Usage/Attributes.md) which could be represented in extended user attributes but their support differs greatly among different filesystems / operating systems
-*   Trilium makes links / relations between different notes which can be quickly retrieved / navigated (e.g. for [note map](Advanced%20Usage/Note%20Map%20\(Link%20map%2C%20Tree%20map\).md)). There's no such support in file systems which means these would have to be stored in some kind of side-car files (mini-databases).
+*   Trilium allows storing note [attributes](Advanced Usage/Attributes.md) which could be represented in extended user attributes but their support differs greatly among different filesystems / operating systems
+*   Trilium makes links / relations between different notes which can be quickly retrieved / navigated (e.g. for [note map](Advanced Usage/Note Map \(Link map, Tree map\).md)). There's no such support in file systems which means these would have to be stored in some kind of side-car files (mini-databases).
 *   Filesystems are generally not transactional. While this is not completely required for a note-taking application, having transactions make it way easier to keep notes and their metadata in predictable and consistent state.
 
 ## Search-related Questions

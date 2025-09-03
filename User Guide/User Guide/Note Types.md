@@ -10,16 +10,16 @@ To create a new note of a different type, head to the <a class="reference-link"
 *   _Insert note after_, to put the new note underneath the one selected.
 *   _Insert child note_, to insert the note as a child of the selected note.
 
-![](Note%20Types_image.png)
+![](Note Types_image.png)
 
 ## Creating a new note of a different type via add link or new tab
 
-*   When adding a [link](Note%20Types/Text/Links.md) in a <a class="reference-link" href="Note%20Types/Text.md">Text</a> note, type the desired title of the new note and press Enter. Afterwards the type of the note will be asked.
+*   When adding a [link](Note Types/Text/Links.md) in a <a class="reference-link" href="Note%20Types/Text.md">Text</a> note, type the desired title of the new note and press Enter. Afterwards the type of the note will be asked.
 *   Similarly, when creating a new tab, type the desired title and press Enter.
 
 ## Changing the type of a note
 
-It is possible to change the type of a note after it has been created via the _Basic Properties_ tab in the <a class="reference-link" href="Basic%20Concepts%20and%20Features/UI%20Elements/Ribbon.md">Ribbon</a>. Note that it's generally a good idea to change the note type only if the note is empty. Can also be used to edit the [source of a note](Advanced%20Usage/Note%20source.md).
+It is possible to change the type of a note after it has been created via the _Basic Properties_ tab in the <a class="reference-link" href="Basic%20Concepts%20and%20Features/UI%20Elements/Ribbon.md">Ribbon</a>. Note that it's generally a good idea to change the note type only if the note is empty. Can also be used to edit the [source of a note](Advanced Usage/Note source.md).
 
 ## Supported note types
 

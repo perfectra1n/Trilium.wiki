@@ -1,7 +1,7 @@
 # Search
 <figure class="image"><img style="aspect-ratio:987/725;" src="Search_image.png" width="987" height="725"></figure>
 
-Note search enables you to find notes by searching for text in the title, content, or [attributes](../../Advanced%20Usage/Attributes.md) of the notes. You also have the option to save your searches, which will create a special search note which is visible on your navigation tree and contains the search results as sub-items.
+Note search enables you to find notes by searching for text in the title, content, or [attributes](../../Advanced Usage/Attributes.md) of the notes. You also have the option to save your searches, which will create a special search note which is visible on your navigation tree and contains the search results as sub-items.
 
 ## Accessing the search
 
@@ -10,13 +10,13 @@ Note search enables you to find notes by searching for text in the title, conten
 
 ## Interaction
 
-To search for notes, click on the magnifying glass icon on the toolbar or press the keyboard [shortcut](../Keyboard%20Shortcuts.md).
+To search for notes, click on the magnifying glass icon on the toolbar or press the keyboard [shortcut](../Keyboard Shortcuts.md).
 
 1.  Set the text to search for in the _Search string_ field.
     1.  Apart from searching for words ad-literam, there is also the possibility to search for attributes or properties of notes.
     2.  See the examples below for more information.
 2.  To limit the search to a note and its sub-children, set a note in _Ancestor_.
-    1.  This value is also pre-filled if the search is triggered from a [hoisted note](Note%20Hoisting.md) or a [workspace](Workspaces.md).
+    1.  This value is also pre-filled if the search is triggered from a [hoisted note](Note Hoisting.md) or a [workspace](Workspaces.md).
     2.  To search the entire database, keep the value empty.
 3.  To limit the search to only a few levels of hierarchy (e.g. look in sub-children but not in sub-sub-children of a note), set the _depth_ field to one of the provided values.
 4.  In addition to that, the search can be configured via the _Add search options_ buttons, as described in the follow-up section.
@@ -37,7 +37,7 @@ The options available are:
     1.  This feature allows writing a <a class="reference-link" href="../../Note%20Types/Code.md">Code</a> note that will handle the search on its own.
 2.  Fast search
     1.  The search will not look into the content of the notes, but it will still look into note titles and attributes, relations (based on the search query).
-    2.  This method can speed up the search considerably for large [databases](../../Advanced%20Usage/Database.md).
+    2.  This method can speed up the search considerably for large [databases](../../Advanced Usage/Database.md).
 3.  Include archived
     1.  <a class="reference-link" href="../Notes/Archived%20Notes.md">Archived Notes</a> will also be included in the results, whereas otherwise they would be ignored.
 4.  Order by

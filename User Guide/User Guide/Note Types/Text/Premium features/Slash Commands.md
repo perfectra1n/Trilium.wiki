@@ -18,5 +18,5 @@ Slash commands is a feature of <a class="reference-link" href="../../Text.md">T
 
 Apart from the common set of commands, some features are specially integrated with the slash commands:
 
-*   For [admonitions](../Block%20quotes%20%26%20admonitions.md), each admonition type (e.g. note, tip) will be individually displayed.
+*   For [admonitions](../Block quotes & admonitions.md), each admonition type (e.g. note, tip) will be individually displayed.
 *   Every <a class="reference-link" href="Text%20Snippets.md">Text Snippets</a> will also appear individually, making it easy to insert them.

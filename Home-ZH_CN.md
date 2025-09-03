@@ -22,7 +22,7 @@ Trilium Notes 是一款免费且开源、跨平台的阶层式笔记应用程序
 * 无缝的[笔记版本管理](https://triliumnext.github.io/Docs/Wiki/note-revisions)。
 * 笔记[属性](https://triliumnext.github.io/Docs/Wiki/attributes)可用于笔记的组织、查询与高级[脚本](https://triliumnext.github.io/Docs/Wiki/scripts)。
 * 接口提供英文、德文、西班牙文、法文、罗马尼亚文与中文（简体与正体）。
-* 直接整合 [OpenID 与 TOTP](./User%20Guide/User%20Guide/Installation%20%26%20Setup/Server%20Installation/Multi-Factor%20Authentication.md) 以实现更安全的登录。
+* 直接整合 [OpenID 与 TOTP](./User Guide/User Guide/Installation & Setup/Server Installation/Multi-Factor Authentication.md) 以实现更安全的登录。
 * 与自架的同步服务器进行[同步](https://triliumnext.github.io/Docs/Wiki/synchronization)  
   * 另有[第三方同步服务器托管服务](https://trilium.cc/paid-hosting)。
 * 将笔记[分享](https://triliumnext.github.io/Docs/Wiki/sharing)（公开发布）到互联网。
@@ -30,7 +30,7 @@ Trilium Notes 是一款免费且开源、跨平台的阶层式笔记应用程序
 * 手绘/示意图：基于 [Excalidraw](https://excalidraw.com/)（笔记类型为「canvas」）。
 * 用于可视化笔记及其关系的[关系图](https://triliumnext.github.io/Docs/Wiki/relation-map)与[链接图](https://triliumnext.github.io/Docs/Wiki/link-map)。
 * 思维导图：基于 [Mind Elixir](https://docs.mind-elixir.com/)。
-* 具有定位钉与 GPX 轨迹的[地图](./User%20Guide/User%20Guide/Note%20Types/Geo%20Map.md)。
+* 具有定位钉与 GPX 轨迹的[地图](./User Guide/User Guide/Note Types/Geo Map.md)。
 * [脚本](https://triliumnext.github.io/Docs/Wiki/scripts)——参见[高级展示](https://triliumnext.github.io/Docs/Wiki/advanced-showcases)。
 * 用于自动化的 [REST API](https://triliumnext.github.io/Docs/Wiki/etapi)。
 * 在可用性与效能上均可良好扩展，支持超过 100,000 笔笔记。
@@ -39,7 +39,7 @@ Trilium Notes 是一款免费且开源、跨平台的阶层式笔记应用程序
 * [Evernote 导入](https://triliumnext.github.io/Docs/Wiki/evernote-import)与 [Markdown 导入与导出](https://triliumnext.github.io/Docs/Wiki/markdown)。
 * 用于快速保存网页内容的 [Web Clipper](https://triliumnext.github.io/Docs/Wiki/web-clipper)。
 * 可自定义的 UI（侧边栏按钮、用户自定义小组件等）。
-* [度量指标（Metrics）](./User%20Guide/User%20Guide/Advanced%20Usage/Metrics.md)，并附有 [Grafana 仪表板](./User%20Guide/User%20Guide/Advanced%20Usage/Metrics/grafana-dashboard.json)。
+* [度量指标（Metrics）](./User Guide/User Guide/Advanced Usage/Metrics.md)，并附有 [Grafana 仪表板](./User Guide/User Guide/Advanced Usage/Metrics/grafana-dashboard.json)。
 
 ✨ 想要更多 TriliumNext 的主题、脚本、外挂与资源，亦可参考以下第三方资源／社群：
 
@@ -58,13 +58,13 @@ Trilium Notes 是一款免费且开源、跨平台的阶层式笔记应用程序
 
 ## 📖 文件
 
-我们目前正将文件搬移至应用程序内（在 Trilium 中按 `F1`）。在完成前，文件中可能会有缺漏。如果你想在 GitHub 上查看，也可以直接查看[使用说明](./User%20Guide/User%20Guide/)。
+我们目前正将文件搬移至应用程序内（在 Trilium 中按 `F1`）。在完成前，文件中可能会有缺漏。如果你想在 GitHub 上查看，也可以直接查看[使用说明](./User Guide/User Guide/)。
 
 以下提供一些快速连结，方便你导览文件：
-- [服务器安装](./User%20Guide/User%20Guide/Installation%20&%20Setup/Server%20Installation.md)
-  - [Docker 安装](./User%20Guide/User%20Guide/Installation%20&%20Setup/Server%20Installation/1.%20Installing%20the%20server/Using%20Docker.md)
-- [升级 TriliumNext](./User%20Guide/User%20Guide/Installation%20%26%20Setup/Upgrading%20TriliumNext.md)
-- [基本概念与功能－笔记](./User%20Guide/User%20Guide/Basic%20Concepts%20and%20Features/Notes.md)
+- [服务器安装](./User Guide/User Guide/Installation & Setup/Server Installation.md)
+  - [Docker 安装](./User Guide/User Guide/Installation & Setup/Server Installation/1. Installing the server/Using Docker.md)
+- [升级 TriliumNext](./User Guide/User Guide/Installation & Setup/Upgrading TriliumNext.md)
+- [基本概念与功能－笔记](./User Guide/User Guide/Basic Concepts and Features/Notes.md)
 - [个人知识库的模式](https://triliumnext.github.io/Docs/Wiki/patterns-of-personal-knowledge)
 
 在我们完成重新整理文件架构之前，你也可以[查看旧版文件](https://triliumnext.github.io/Docs)。
@@ -156,7 +156,7 @@ pnpm --filter=desktop electron-forge:make --arch=x64 --platform=win32
 
 ### 开发者文件
 
-请参阅[环境设定指南](./Developer%20Guide/Developer%20Guide/Environment%20Setup.md)。若有更多疑问，欢迎透过上方「与我们交流」章节所列连结与我们联系。
+请参阅[环境设定指南](./Developer Guide/Developer Guide/Environment Setup.md)。若有更多疑问，欢迎透过上方「与我们交流」章节所列连结与我们联系。
 
 ## 👏 鸣谢
 

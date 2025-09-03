@@ -1,5 +1,5 @@
 # TLS Configuration
-Configuring TLS is essential for [server installation](../Server%20Installation.md) in Trilium. This guide details the steps to set up TLS within Trilium itself.
+Configuring TLS is essential for [server installation](../Server Installation.md) in Trilium. This guide details the steps to set up TLS within Trilium itself.
 
 For a more robust solution, consider using TLS termination with a reverse proxy (recommended, e.g., Nginx). You can follow a [guide like this](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04) for such setups.
 
@@ -12,7 +12,7 @@ You have two options for obtaining a TLS certificate:
 
 ## Modifying `config.ini`
 
-Once you have your certificate, modify the `config.ini` file in the [data directory](../Data%20directory.md) to configure Trilium to use it:
+Once you have your certificate, modify the `config.ini` file in the [data directory](../Data directory.md) to configure Trilium to use it:
 
 ```
 [Network]
@@ -25,7 +25,7 @@ certPath=/[username]/.acme.sh/[hostname]/fullchain.cer
 keyPath=/[username]/.acme.sh/[hostname]/example.com.key
 ```
 
-You can also review the [configuration](../../Advanced%20Usage/Configuration%20\(config.ini%20or%20e.md) file to provide all `config.ini` values as environment variables instead. For example, you can configure TLS using environment variables:
+You can also review the [configuration](../../Advanced Usage/Configuration \(config.ini or e.md) file to provide all `config.ini` values as environment variables instead. For example, you can configure TLS using environment variables:
 
 ```sh
 export TRILIUM_NETWORK_HTTPS=true

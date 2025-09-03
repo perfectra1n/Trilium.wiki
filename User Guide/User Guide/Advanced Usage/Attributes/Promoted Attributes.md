@@ -1,7 +1,7 @@
 # Promoted Attributes
 Promoted attributes are [attributes](../Attributes.md) which are considered important and thus are "promoted" onto the main note UI. See example below:
 
-![](Promoted%20Attributes_promot.png)
+![](Promoted Attributes_promot.png)
 
 You can see the note having kind of form with several fields. Each of these is just regular attribute, the only difference is that they appear on the note itself.
 
@@ -15,11 +15,11 @@ Attribute is always name-value pair where both name and value are strings.
 
 _Attribute definition_ specifies how should this value be interpreted - is it just string, or is it a date? Should we allow multiple values or note? And importantly, should we _promote_ the attribute or not?
 
-![](Promoted%20Attributes_image.png)
+![](Promoted Attributes_image.png)
 
 You can notice tag attribute definition. These "definition" attributes define how the "value" attributes should behave.
 
-So there's one attribute for value and one for definition. But notice how definition attribute is [Inheritable](Attribute%20Inheritance.md), meaning that it's also applied to all descendant note. So in a way, this definition is used for the whole subtree while "value" attributes are applied only for this note.
+So there's one attribute for value and one for definition. But notice how definition attribute is [Inheritable](Attribute Inheritance.md), meaning that it's also applied to all descendant note. So in a way, this definition is used for the whole subtree while "value" attributes are applied only for this note.
 
 ### Inverse relation
 

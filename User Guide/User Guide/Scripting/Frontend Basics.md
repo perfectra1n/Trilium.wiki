@@ -1,11 +1,11 @@
 # Frontend Basics
 ## Frontend API
 
-The frontend api supports two styles, regular scripts that are run with the current app and note context, and widgets that export an object to Trilium to be used in the UI. In both cases, the frontend api of Trilium is available to scripts running in the frontend context as global variable `api`. The members and methods of the api can be seen on the [Script API](Script%20API.md) page.
+The frontend api supports two styles, regular scripts that are run with the current app and note context, and widgets that export an object to Trilium to be used in the UI. In both cases, the frontend api of Trilium is available to scripts running in the frontend context as global variable `api`. The members and methods of the api can be seen on the [Script API](Script API.md) page.
 
 ## Scripts
 
-Scripts don't have any special requirements. They can be run at will using the execute button in the UI or they can be configured to run at certain times using [Attributes](../Advanced%20Usage/Attributes.md) on the note containing the script.
+Scripts don't have any special requirements. They can be run at will using the execute button in the UI or they can be configured to run at certain times using [Attributes](../Advanced Usage/Attributes.md) on the note containing the script.
 
 ### Global Events
 
@@ -19,7 +19,7 @@ This attribute is called `#run` and it can have any of the following values:
 
 ### Entity Events
 
-These events are triggered by certain [relations](../Advanced%20Usage/Attributes.md) to other notes. Meaning that the script is triggered only if the note has this script attached to it through relations (or it can inherit it).
+These events are triggered by certain [relations](../Advanced Usage/Attributes.md) to other notes. Meaning that the script is triggered only if the note has this script attached to it through relations (or it can inherit it).
 
 *   `runOnNoteCreation` - executes when note is created on backend.
 *   `runOnNoteTitleChange` - executes when note title is changed (includes note creation as well).
@@ -54,4 +54,4 @@ Conversely to scripts, widgets do have some specific requirements in order to wo
 
 ### Tutorial
 
-For more information on building widgets, take a look at [Widget Basics](Custom%20Widgets/Widget%20Basics.md).
+For more information on building widgets, take a look at [Widget Basics](Custom Widgets/Widget Basics.md).

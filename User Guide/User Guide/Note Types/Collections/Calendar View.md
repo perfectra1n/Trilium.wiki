@@ -16,21 +16,21 @@ Unlike other Collection view types, the Calendar view also allows some kind of i
 
 |     |     |     |
 | --- | --- | --- |
-| 1   | ![](2_Calendar%20View_image.png) | The Calendar View works only for Collection note types. To create a new note, right click on the note tree on the left and select Insert note after, or Insert child note and then select _Collection_. |
-| 2   | ![](3_Calendar%20View_image.png) | Once created, the “View type” of the Collection needs changed to “Calendar”, by selecting the “Collection Properties” tab in the ribbon. |
+| 1   | ![](2_Calendar View_image.png) | The Calendar View works only for Collection note types. To create a new note, right click on the note tree on the left and select Insert note after, or Insert child note and then select _Collection_. |
+| 2   | ![](3_Calendar View_image.png) | Once created, the “View type” of the Collection needs changed to “Calendar”, by selecting the “Collection Properties” tab in the ribbon. |
 
 ## Creating a new event/note
 
 *   Clicking on a day will create a new child note and assign it to that particular day.
     *   You will be asked for the name of the new note. If the popup is dismissed by pressing the close button or escape, then the note will not be created.
 *   It's possible to drag across multiple days to set both the start and end date of a particular note.  
-    ![](Calendar%20View_image.png)
+    ![](Calendar View_image.png)
 *   Creating new notes from the calendar will respect the `~child:template` relation if set on the Collection note.
 
 ## Interacting with events
 
 *   Hovering the mouse over an event will display information about the note.  
-    ![](7_Calendar%20View_image.png)
+    ![](7_Calendar View_image.png)
 *   Left clicking the event will open a <a class="reference-link" href="../../Basic%20Concepts%20and%20Features/UI%20Elements/Quick%20edit.md">Quick edit</a> to edit the note in a popup while allowing easy return to the calendar by just dismissing the popup.
     *   Middle clicking will open the note in a new tab.
     *   Right click will offer more options including opening the note in a new split or window.
@@ -66,7 +66,7 @@ For each note of the calendar, the following attributes can be used:
 | `#calendar:color` | Similar to `#color`, but applies the color only for the event in the calendar and not for other places such as the note tree. |
 | `#iconClass` | If present, the icon of the note will be displayed to the left of the event title. |
 | `#calendar:title` | Changes the title of an event to point to an attribute of the note other than the title, can either a label or a relation (without the `#` or `~` symbol). See _Use-cases_ for more information. |
-| `#calendar:displayedAttributes` | Allows displaying the value of one or more attributes in the calendar like this:      <br>  <br>![](9_Calendar%20View_image.png)     <br>  <br>`#weight="70" #Mood="Good" #calendar:displayedAttributes="weight,Mood"`    <br>  <br>It can also be used with relations, case in which it will display the title of the target note:     <br>  <br>`~assignee=@My assignee #calendar:displayedAttributes="assignee"` |
+| `#calendar:displayedAttributes` | Allows displaying the value of one or more attributes in the calendar like this:      <br>  <br>![](9_Calendar View_image.png)     <br>  <br>`#weight="70" #Mood="Good" #calendar:displayedAttributes="weight,Mood"`    <br>  <br>It can also be used with relations, case in which it will display the title of the target note:     <br>  <br>`~assignee=@My assignee #calendar:displayedAttributes="assignee"` |
 | `#calendar:startDate` | Allows using a different label to represent the start date, other than `startDate` (e.g. `expiryDate`). The label name **must not be** prefixed with `#`. If the label is not defined for a note, the default will be used instead. |
 | `#calendar:endDate` | Similar to `#calendar:startDate`, allows changing the attribute which is being used to read the end date. |
 | `#calendar:startTime` | Similar to `#calendar:startDate`, allows changing the attribute which is being used to read the start time. |
@@ -74,7 +74,7 @@ For each note of the calendar, the following attributes can be used:
 
 ## How the calendar works
 
-![](11_Calendar%20View_image.png)
+![](11_Calendar View_image.png)
 
 The calendar displays all the child notes of the Collection that have a `#startDate`. An `#endDate` can optionally be added.
 
@@ -88,7 +88,7 @@ If editing the start date and end date from the note itself is desirable, the fo
 
 This will result in:
 
-![](10_Calendar%20View_image.png)
+![](10_Calendar View_image.png)
 
 When not used in a Journal, the calendar is recursive. That is, it will look for events not just in its child notes but also in the children of these child notes.
 

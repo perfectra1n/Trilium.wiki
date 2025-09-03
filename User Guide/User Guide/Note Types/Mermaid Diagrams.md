@@ -12,14 +12,14 @@ Depending on the chart being edited and user preference, there are two layouts s
 *   Horizontal, where the source code (editable part) is on the left side of the screen and the preview is to the right.
 *   Vertical, where the source code is at the bottom of the screen and the preview is at the top.
 
-It's possible to switch between the two layouts at any time by pressing the ![](Mermaid%20Diagrams_image.png) icon in the <a class="reference-link" href="../Basic%20Concepts%20and%20Features/UI%20Elements/Floating%20buttons.md">Floating buttons</a> area.
+It's possible to switch between the two layouts at any time by pressing the ![](Mermaid Diagrams_image.png) icon in the <a class="reference-link" href="../Basic%20Concepts%20and%20Features/UI%20Elements/Floating%20buttons.md">Floating buttons</a> area.
 
 ## Interaction
 
 *   The source code of the diagram (in Mermaid format) is displayed on the left or bottom side of the note (depending on the layout).
     *   Changing the diagram code will refresh automatically the diagram.
 *   The preview of the diagram is displayed at the right or top side of the note (depending on the layout):
-    *   There are dedicated buttons at the bottom-right of the preview to control the zoom in, zoom out or re-center the diagram: ![](1_Mermaid%20Diagrams_image.png)
+    *   There are dedicated buttons at the bottom-right of the preview to control the zoom in, zoom out or re-center the diagram: ![](1_Mermaid Diagrams_image.png)
     *   The preview can be moved around by holding the left mouse button and dragging.
     *   Zooming can also be done by using the scroll wheel.
     *   The zoom and position on the preview will remain fixed as the diagram changes, to be able to work more easily with large diagrams.

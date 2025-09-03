@@ -35,7 +35,7 @@ If you get errors during download, check on the [releases page](https://github.c
 To determine the `NODE_MODULE_VERSION` that is required, look for `This version of Node.js requires`  
 `NODE_MODULE_VERSION` in the error when starting Trilium via:
 
-*   `npm run start-electron` (or run any Electron [delivery](../../Build%20deliveries%20locally.md)), case in which the `ELECTRON_VERSION` variable needs to be changed.
+*   `npm run start-electron` (or run any Electron [delivery](../../Build deliveries locally.md)), case in which the `ELECTRON_VERSION` variable needs to be changed.
 *   `npm run start-server` (or run the Linux server delivery), case in which the `NODE_VERSION` variable needs to be changed.
 
 Check which files got changed after running the update script and for each platform that got changed, test it locally via <a class="reference-link" href="../../Build%20deliveries%20locally.md">Build deliveries locally</a> or via the CI.

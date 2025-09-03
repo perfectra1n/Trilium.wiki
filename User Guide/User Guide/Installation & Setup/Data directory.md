@@ -1,7 +1,7 @@
 # Data directory
 Data directory contains:
 
-*   `document.db` - [database](../Advanced%20Usage/Database.md)
+*   `document.db` - [database](../Advanced Usage/Database.md)
 *   `config.ini` - instance level settings like port on which the Trilium application runs
 *   `backup` - contains automatically [backup](Backup.md) of documents
 *   `log` - contains application log files
@@ -10,7 +10,7 @@ Data directory contains:
 
 Easy way how to find out which data directory Trilium uses is to look at the "About Trilium Notes" dialog (from "Menu" in upper left corner):
 
-![](Data%20directory_image.png)
+![](Data directory_image.png)
 
 Here's how the location is decided:
 
@@ -65,7 +65,7 @@ Here is a pre-defined template, where you just need to add your path to:
 
 ### Create a script to run with specific data directory
 
-An alternative to globally setting environment variable is to run only the Trilium Notes with this environment variable. This then allows for different setup styles like two [database](../Advanced%20Usage/Database.md) instances or "portable" installation.
+An alternative to globally setting environment variable is to run only the Trilium Notes with this environment variable. This then allows for different setup styles like two [database](../Advanced Usage/Database.md) instances or "portable" installation.
 
 To do this in unix based systems simply run trilium like this:
 

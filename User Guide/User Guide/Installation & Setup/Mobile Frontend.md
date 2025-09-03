@@ -1,26 +1,26 @@
 # Mobile Frontend
-Trilium ([server edition](Server%20Installation.md)) has a mobile web frontend which is optimized for touch based devices - smartphones and tablets. It is activated automatically during login process based on browser detection.
+Trilium ([server edition](Server Installation.md)) has a mobile web frontend which is optimized for touch based devices - smartphones and tablets. It is activated automatically during login process based on browser detection.
 
 Mobile frontend is limited in features compared to full desktop frontend. See below for more details on this.
 
-Note that this is not an Android/iOS app, this is just mobile friendly web page served on the [server edition](Server%20Installation.md).
+Note that this is not an Android/iOS app, this is just mobile friendly web page served on the [server edition](Server Installation.md).
 
 ## Screenshots
 
 ### Mobile phone
 
-![](Mobile%20Frontend_mobile-sma.png)
+![](Mobile Frontend_mobile-sma.png)
 
 ### Tablet
 
-![](Mobile%20Frontend_mobile-tab.png)
+![](Mobile Frontend_mobile-tab.png)
 
 ## Limitations
 
 Mobile frontend provides only some of the features of the full desktop frontend:
 
 *   it is possible to browse the whole note tree, read and edit all types of notes, but you can create only text notes
-*   reading and editing [protected notes](../Basic%20Concepts%20and%20Features/Notes/Protected%20Notes.md) is possible, but creating them is not supported
+*   reading and editing [protected notes](../Basic Concepts and Features/Notes/Protected Notes.md) is possible, but creating them is not supported
 *   editing options is not supported
 *   cloning notes is not supported
 *   uploading file attachments is not supported

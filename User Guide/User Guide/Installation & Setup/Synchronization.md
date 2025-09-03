@@ -9,7 +9,7 @@ In this setup, a central server (referred to as the _sync server_) and multiple 
 
 ### Security Considerations
 
-Setting up the server securely is critical and can be complex. It is crucial to use a valid [TLS certificate](Server%20Installation/TLS%20Configuration.md) (HTTPS) rather than an unencrypted HTTP connection to ensure security and avoid potential vulnerabilities.
+Setting up the server securely is critical and can be complex. It is crucial to use a valid [TLS certificate](Server Installation/TLS Configuration.md) (HTTPS) rather than an unencrypted HTTP connection to ensure security and avoid potential vulnerabilities.
 
 ### Synchronizing a Desktop Instance with a Sync Server
 
@@ -26,7 +26,7 @@ This method is used when you already have a desktop instance of Trilium and want
 
 This method is used when you already have a sync server and want to configure a new desktop instance to sync with it.
 
-1.  **Desktop Setup**: Follow the [desktop installation page](Desktop%20Installation.md).
+1.  **Desktop Setup**: Follow the [desktop installation page](Desktop Installation.md).
 2.  **Initial Configuration**: When prompted, choose the option to set up sync with a sync server.
 
 ![screenshot of the sync from server setup page](Synchronization_sync-init.png)
@@ -63,7 +63,7 @@ This will disable TLS certificate verification, significantly reducing security 
 
 ### Conflict Resolution
 
-If you edit the same note on multiple instances before synchronization, Trilium resolves conflicts by retaining the newer change and discarding the older one. The older version remains accessible in [note revisions](../Basic%20Concepts%20and%20Features/Notes/Note%20Revisions.md), allowing data recovery if needed.
+If you edit the same note on multiple instances before synchronization, Trilium resolves conflicts by retaining the newer change and discarding the older one. The older version remains accessible in [note revisions](../Basic Concepts and Features/Notes/Note Revisions.md), allowing data recovery if needed.
 
 ### Hash Check
 

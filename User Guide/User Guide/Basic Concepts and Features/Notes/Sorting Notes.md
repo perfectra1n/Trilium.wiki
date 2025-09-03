@@ -12,7 +12,7 @@ The sorting dialog allows:
 
 ## Automatic/Permanent Sorting
 
-Child notes can be automatically sorted by attaching specific [labels](../../Advanced%20Usage/Attributes.md) to the parent note:
+Child notes can be automatically sorted by attaching specific [labels](../../Advanced Usage/Attributes.md) to the parent note:
 
 *   `#sorted`: Enables sorting. Can optionally include the name of the note's property/label for sorting criteria (details below).
 *   `#sortDirection`: By default, sorting is ascending. Set this to `desc` to sort in descending order.

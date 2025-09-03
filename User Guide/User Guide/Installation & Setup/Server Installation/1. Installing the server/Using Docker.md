@@ -108,8 +108,8 @@ If you want to run your instance in a non-default way, please use the volume swi
 
 ## Reverse Proxy
 
-1.  [Nginx](../2.%20Reverse%20proxy/Nginx.md)
-2.  [Apache](../2.%20Reverse%20proxy/Apache.md)
+1.  [Nginx](../2. Reverse proxy/Nginx.md)
+2.  [Apache](../2. Reverse proxy/Apache.md)
 
 ### Note on --user Directive
 

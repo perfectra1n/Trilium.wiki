@@ -5,7 +5,7 @@ Trilium supports seamless versioning of notes by storing snapshots ("revisions")
 
 Time interval of taking note snapshot is configurable in the Options -> Other dialog. This provides a tradeoff between more revisions and more data to store.
 
-To turn off note versioning for a particular note (or subtree), add `disableVersioning` [label](../../Advanced%20Usage/Attributes.md)to the note.
+To turn off note versioning for a particular note (or subtree), add `disableVersioning` [label](../../Advanced Usage/Attributes.md)to the note.
 
 ## Note Revision Snapshots Limit
 
@@ -17,4 +17,4 @@ You can click the **Erase excess revision snapshots now** button to apply the ch
 
 Note revisions can be accessed through the button on the right of ribbon toolbar.
 
-![](Note%20Revisions_note-revisi.png)
+![](Note Revisions_note-revisi.png)

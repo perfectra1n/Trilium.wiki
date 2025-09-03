@@ -6,7 +6,7 @@ Depending on the current note, a panel will appear near the top-right of the not
 For example:
 
 *   For <a class="reference-link" href="../../Note%20Types/Mermaid%20Diagrams.md">Mermaid Diagrams</a> and <a class="reference-link" href="../../Note%20Types/Canvas.md">Canvas</a>, there are buttons to download the SVG representation of the note, or to copy a reference to the note for pasting it a <a class="reference-link" href="../../Note%20Types/Text.md">Text</a> note.
-*   For [read-only notes](../Notes/Read-Only%20Notes.md), there is a button to temporarily edit the note for quick modifications.
+*   For [read-only notes](../Notes/Read-Only Notes.md), there is a button to temporarily edit the note for quick modifications.
 
 ## Interaction
 

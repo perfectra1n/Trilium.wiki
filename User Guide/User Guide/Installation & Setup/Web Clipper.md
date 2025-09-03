@@ -1,5 +1,5 @@
 # Web Clipper
-![](Web%20Clipper_image.png)
+![](Web Clipper_image.png)
 
 Trilium Web Clipper is a web browser extension which allows user to clip text, screenshots, whole pages and short notes and save them directly to Trilium Notes.
 
@@ -17,7 +17,7 @@ Firefox and Chrome are supported browsers, but the chrome build should work on o
 
 Trilium will save these clippings as a new child note under a "clipper inbox" note.
 
-By default, that's the [day note](../Advanced%20Usage/Advanced%20Showcases/Day%20Notes.md) but you can override that by setting the [label](../Advanced%20Usage/Attributes.md) `clipperInbox`, on any other note.
+By default, that's the [day note](../Advanced Usage/Advanced Showcases/Day Notes.md) but you can override that by setting the [label](../Advanced Usage/Attributes.md) `clipperInbox`, on any other note.
 
 If there's multiple clippings from the same page (and on the same day), then they will be added to the same note.
 
@@ -30,7 +30,7 @@ If there's multiple clippings from the same page (and on the same day), then the
 
 The extension needs to connect to a running Trilium instance. By default, it scans a port range on the local computer to find a desktop Trilium instance.
 
-It's also possible to configure the [server](Server%20Installation.md) address if you don't run the desktop application, or want it to work without the desktop application running.
+It's also possible to configure the [server](Server Installation.md) address if you don't run the desktop application, or want it to work without the desktop application running.
 
 ## Username
 

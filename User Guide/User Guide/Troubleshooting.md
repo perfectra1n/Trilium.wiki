@@ -21,7 +21,7 @@ TRILIUM_START_NOTE_ID=root ./trilium
 
 ## Broken Script Prevents Application Startup
 
-If a custom script causes Triliumto crash, and it is set as a startup script or in an active [custom widget](Scripting/Custom%20Widgets.md), start Triliumin "safe mode" to prevent any custom scripts from executing:
+If a custom script causes Triliumto crash, and it is set as a startup script or in an active [custom widget](Scripting/Custom Widgets.md), start Triliumin "safe mode" to prevent any custom scripts from executing:
 
 ```
 TRILIUM_SAFE_MODE=true ./trilium
@@ -35,11 +35,11 @@ Once Trilium starts, locate and fix or delete the problematic note.
 
 Trilium periodically verifies the logical consistency of the database (e.g., ensuring every note has a parent). If inconsistencies are detected, you will be notified via the UI.
 
-In such cases, file a bug report and attach an [anonymized database](Troubleshooting/Anonymized%20Database.md) if necessary.
+In such cases, file a bug report and attach an [anonymized database](Troubleshooting/Anonymized Database.md) if necessary.
 
 ## Restoring Backup
 
-Trilium makes regular automatic backups. If issues become severe, you can [restore from a backup](Installation%20%26%20Setup/Backup.md).
+Trilium makes regular automatic backups. If issues become severe, you can [restore from a backup](Installation & Setup/Backup.md).
 
 ## Forgotten Password
 
@@ -48,7 +48,7 @@ If you forget your password:
 *   Protected notes are irretrievable without the password.
 *   Unprotected notes can be recovered. Follow these steps:
 
-Access the [database](Advanced%20Usage/Database.md) file in the [data directory](Installation%20%26%20Setup/Data%20directory.md). Open the `document.db` file with an SQLite client (e.g., [DB Browser](https://sqlitebrowser.org/)) and execute the following queries:
+Access the [database](Advanced Usage/Database.md) file in the [data directory](Installation & Setup/Data directory.md). Open the `document.db` file with an SQLite client (e.g., [DB Browser](https://sqlitebrowser.org/)) and execute the following queries:
 
 ```
 UPDATE options SET value = '77/twC5O00cuQgNC63VK32qOKKYwj21ev3jZDXoytVU=' WHERE name = 'passwordVerificationSalt';
@@ -68,4 +68,4 @@ If you continue using the existing document file, change your password (Options 
 Reporting bugs is highly valuable. Here are some tips:
 
 *   Use GitHub issues for reporting: [https://github.com/TriliumNext/Trilium/issues](https://github.com/TriliumNext/Trilium/issues)
-*   Refer to the [error logs](Troubleshooting/Error%20logs.md) page for information on providing necessary details.
+*   Refer to the [error logs](Troubleshooting/Error logs.md) page for information on providing necessary details.

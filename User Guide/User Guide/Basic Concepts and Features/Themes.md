@@ -9,8 +9,8 @@ Trilium comes with a couple pre-installed color themes, with the default being a
 
 Trilium supports custom user themes, allowing you to personalize the application's appearance. To create a custom theme, follow these steps:
 
-1.  **Create a CSS Code Note**: Start by creating a new [code note](../Note%20Types/Code.md) with the `CSS` type.
-2.  **Annotate with** `#appTheme`: Add the [attribute](../Advanced%20Usage/Attributes.md) `#appTheme=my-theme-name` to your note, where `my-theme-name` is the name of your custom theme.
+1.  **Create a CSS Code Note**: Start by creating a new [code note](../Note Types/Code.md) with the `CSS` type.
+2.  **Annotate with** `#appTheme`: Add the [attribute](../Advanced Usage/Attributes.md) `#appTheme=my-theme-name` to your note, where `my-theme-name` is the name of your custom theme.
 3.  **Define Your Styles**: Write your custom CSS within the note. Below is an example of a custom theme:
 
 ```
@@ -74,7 +74,7 @@ body .CodeMirror {
 Once you've created your custom theme:
 
 1.  Go to "Menu" -> "Options" -> "Appearance."
-2.  In the theme selection dropdown, you should see your custom theme listed under the name you provided with the `#appTheme` [label](../Advanced%20Usage/Attributes.md).
+2.  In the theme selection dropdown, you should see your custom theme listed under the name you provided with the `#appTheme` [label](../Advanced Usage/Attributes.md).
 3.  Select your custom theme to activate it.
 
 If you make changes to your theme, press <kbd>Ctrl</kbd> + <kbd>R</kbd> to reload the frontend and apply your updates.
@@ -96,7 +96,7 @@ In addition to full themes, Trilium allows for custom CSS that isn't tied to a t
 To use custom CSS:
 
 1.  **Create a CSS Code Note**: Create a new <a class="reference-link" href="../Note%20Types/Code.md">Code</a> note with the `CSS` type.
-2.  **Add the** `appCss` **Label**: Annotate the note with the `#appCss` [label](../Advanced%20Usage/Attributes.md).
+2.  **Add the** `appCss` **Label**: Annotate the note with the `#appCss` [label](../Advanced Usage/Attributes.md).
 3.  **Write Your CSS**: Add your custom CSS rules to the note.
 
 For example:
@@ -118,7 +118,7 @@ After making changes, press <kbd>Ctrl</kbd> + <kbd>R</kbd> to reload the fronten
 
 To apply specific styles to certain notes in the tree:
 
-*   **Use the** `cssClass` **Attribute**: Add the `cssClass` [attribute](../Advanced%20Usage/Attributes.md) to a note, and assign it a value representing the desired CSS class.
+*   **Use the** `cssClass` **Attribute**: Add the `cssClass` [attribute](../Advanced Usage/Attributes.md) to a note, and assign it a value representing the desired CSS class.
 *   **Define an** `iconClass`: You can also define a custom icon for a note using the `iconClass` attribute, selecting from [Box Icons](https://boxicons.com) or your own custom classes.
 
 For example, if you want to style notes of a specific type, such as notes containing PNG images, you can target them with classes like `type-image mime-image-png`.

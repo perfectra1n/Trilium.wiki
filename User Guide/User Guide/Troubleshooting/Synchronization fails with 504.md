@@ -16,6 +16,6 @@ send_timeout 300;
 
 And restart the server.
 
-See [Nginx Proxy Setup](../Installation%20%26%20Setup/Server%20Installation/2.%20Reverse%20proxy/Nginx.md) for more information about the Nginx setup.
+See [Nginx Proxy Setup](../Installation & Setup/Server Installation/2. Reverse proxy/Nginx.md) for more information about the Nginx setup.
 
 If it still doesn't work, try increasing the timeout.

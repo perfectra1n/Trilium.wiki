@@ -1,5 +1,5 @@
 # MindElixir
-MindElixir is the library we are using for the [Mind Map](../../Note%20Types/Mind%20Map.md) note types.
+MindElixir is the library we are using for the [Mind Map](../../Note Types/Mind Map.md) note types.
 
 The main library is available on [GitHub as mind-elixir-core](https://github.com/SSShooter/mind-elixir-core/issues).
 

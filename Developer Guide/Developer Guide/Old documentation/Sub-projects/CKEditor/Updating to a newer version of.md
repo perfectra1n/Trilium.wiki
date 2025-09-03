@@ -23,7 +23,7 @@ Due to how the repository is structured, updates to the CKEditor are a bit diffi
 3.  When there are complicated conflicts, sometimes it's easier to take everything from the target version instead, for a given path: `git checkout v99.2.0 -- "packages/ckeditor5-list/**"`.
 4.  Go in `packages/ckeditor5-build-trilium/package.json` and run `node sync-version.js` to update the `package.json` with the new versions. Review and commit the change.
 5.  Follow again the dependency setup in <a class="reference-link" href="Environment%20setup.md">Environment setup</a>, as they have changed.
-6.  [Run the build](Building%20the%20editor.md) and check that it works.
+6.  [Run the build](Building the editor.md) and check that it works.
 
 ## Final steps
 

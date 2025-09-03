@@ -5,7 +5,7 @@ Trilium provides a mechanism for [scripts](../Scripting.md) to open a public RES
 
 Let's take a look at an example. The goal is to provide a REST endpoint to which we can send title and content and Trilium will create a note.
 
-We'll start with creating a JavaScript backend [code note](../Note%20Types/Code.md) containing:
+We'll start with creating a JavaScript backend [code note](../Note Types/Code.md) containing:
 
 ```
 const {req, res} = api;
@@ -53,13 +53,13 @@ Trilium will then find our code note created above and execute it. `api.req`, `a
 
 In the code note we check the request method and then use trivial authentication - keep in mind that these endpoints are by default totally unauthenticated, and you need to take care of this yourself.
 
-Once we pass these checks we will just create the desired note using [Script API](../Scripting/Script%20API.md).
+Once we pass these checks we will just create the desired note using [Script API](../Scripting/Script API.md).
 
 ## Custom resource provider
 
 Another common use case is that you want to just expose a file note - in such case you create label `customResourceProvider` (value is again path regex).
 
-For more information, see [Custom Resource Providers](Custom%20Resource%20Providers.md).
+For more information, see [Custom Resource Providers](Custom Resource Providers.md).
 
 ## Advanced concepts
 

@@ -30,9 +30,9 @@ Once a snippet is created, there are two options to insert it:
 > [!TIP]
 > A newly created snippet doesn't appear? Generally it takes up to a few seconds to refresh the list of templates once you make a change.
 > 
-> If this doesn't happen, [reload the application](../../../Troubleshooting/Refreshing%20the%20application.md) and [report the issue](../../../Troubleshooting/Reporting%20issues.md)to us. 
+> If this doesn't happen, [reload the application](../../../Troubleshooting/Refreshing the application.md) and [report the issue](../../../Troubleshooting/Reporting issues.md)to us. 
 
 ## Limitations
 
 *   Whenever a snippet is created, deleted or its title/description are modified, all the open text notes will need to be refreshed. This causes a slight flash for usually under a second, but it can cause some discomfort.
-*   Unlike <a class="reference-link" href="../../../Advanced%20Usage/Templates.md">Templates</a>, the snippets cannot be limited to a particular [workspace](../../../Basic%20Concepts%20and%20Features/Navigation/Workspaces.md).
+*   Unlike <a class="reference-link" href="../../../Advanced%20Usage/Templates.md">Templates</a>, the snippets cannot be limited to a particular [workspace](../../../Basic Concepts and Features/Navigation/Workspaces.md).

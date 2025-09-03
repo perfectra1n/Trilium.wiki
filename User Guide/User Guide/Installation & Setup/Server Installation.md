@@ -5,26 +5,26 @@ This guide outlines the steps to install Trilium on your own server. You might c
 
 There are several ways to install Trilium on a server, each with its own advantages:
 
-*   **Recommended**: [Docker Installation](Server%20Installation/1.%20Installing%20the%20server/Using%20Docker.md) - Available for **AMD64** and **ARM** architectures.
-*   [Packaged Server Installation](Server%20Installation/1.%20Installing%20the%20server/Packaged%20version%20for%20Linux.md)
+*   **Recommended**: [Docker Installation](Server Installation/1. Installing the server/Using Docker.md) - Available for **AMD64** and **ARM** architectures.
+*   [Packaged Server Installation](Server Installation/1. Installing the server/Packaged version for Linux.md)
 *   [PikaPods managed hosting](https://www.pikapods.com/pods?run=trilium-next)
-*   [Manual Installation](Server%20Installation/1.%20Installing%20the%20server/Manually.md)
-*   [Kubernetes](Server%20Installation/1.%20Installing%20the%20server/Using%20Kubernetes.md)
+*   [Manual Installation](Server Installation/1. Installing the server/Manually.md)
+*   [Kubernetes](Server Installation/1. Installing the server/Using Kubernetes.md)
 *   [Cloudron](https://www.cloudron.io/store/com.github.trilium.cloudronapp.html)
 *   [HomelabOS](https://homelabos.com/docs/software/trilium/)
-*   [NixOS Module](Server%20Installation/1.%20Installing%20the%20server/On%20NixOS.md)
+*   [NixOS Module](Server Installation/1. Installing the server/On NixOS.md)
 
-The server installation includes both web and [mobile frontends](Mobile%20Frontend.md).
+The server installation includes both web and [mobile frontends](Mobile Frontend.md).
 
 ## Configuration
 
-After setting up your server installation, you may want to configure settings such as the port or enable [TLS](Server%20Installation/TLS%20Configuration.md). Configuration is managed via the Trilium `config.ini` file, which is located in the [data directory](Data%20directory.md) by default. To begin customizing your setup, copy the provided `config-sample.ini` file with default values to `config.ini`.
+After setting up your server installation, you may want to configure settings such as the port or enable [TLS](Server Installation/TLS Configuration.md). Configuration is managed via the Trilium `config.ini` file, which is located in the [data directory](Data directory.md) by default. To begin customizing your setup, copy the provided `config-sample.ini` file with default values to `config.ini`.
 
-You can also review the [configuration](../Advanced%20Usage/Configuration%20\(config.ini%20or%20e.md) file to provide all `config.ini` values as environment variables instead.
+You can also review the [configuration](../Advanced Usage/Configuration \(config.ini or e.md) file to provide all `config.ini` values as environment variables instead.
 
 ### Config Location
 
-By default, `config.ini`, the [database](../Advanced%20Usage/Database.md), and other important Trilium data files are stored in the [data directory](Data%20directory.md). If you prefer a different location, you can change it by setting the `TRILIUM_DATA_DIR` environment variable:
+By default, `config.ini`, the [database](../Advanced Usage/Database.md), and other important Trilium data files are stored in the [data directory](Data directory.md). If you prefer a different location, you can change it by setting the `TRILIUM_DATA_DIR` environment variable:
 
 ```
 export TRILIUM_DATA_DIR=/home/myuser/data/my-trilium-data
@@ -76,4 +76,4 @@ client_max_body_size 0;
 
 ### Apache
 
-For an Apache setup, refer to the [Apache proxy setup](Server%20Installation/2.%20Reverse%20proxy/Apache.md) guide.
+For an Apache setup, refer to the [Apache proxy setup](Server Installation/2. Reverse proxy/Apache.md) guide.

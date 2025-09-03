@@ -21,14 +21,14 @@ DB Browser for SQLite is a cross-platform editor that can be used to alter the d
 
 To do so:
 
-1.  In the main menu, select File → Open database… and navigate to the database in the [Data directory](../../Installation%20%26%20Setup/Data%20directory.md).
+1.  In the main menu, select File → Open database… and navigate to the database in the [Data directory](../../Installation & Setup/Data directory.md).
 2.  Select the _Execute SQL_ tab.
 3.  Type in the desired SQL statement.
 4.  Press the "Play" button in the toolbar underneath the "Execute SQL" tab (or F5 key).
 5.  Press "Write Changes" in the main toolbar.
 6.  Close the application or close the database.
 
-![](Manually%20altering%20the%20data.png)
+![](Manually altering the data.png)
 
 ### Using the SQLite CLI
 

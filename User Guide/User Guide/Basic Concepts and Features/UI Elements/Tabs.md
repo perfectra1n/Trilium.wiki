@@ -8,7 +8,7 @@ In Trilium, tabs allow easy switching between notes.
 Depending on the <a class="reference-link" href="Vertical%20and%20horizontal%20layout.md">Vertical and horizontal layout</a>:
 
 *   For the vertical layout, the tabs will be placed at the top but to the right of the <a class="reference-link" href="Note%20Tree.md">Note Tree</a>.
-*   For the horizontal layout, the tabs will be placed at the top in full-width, above the [note tree](Note%20Tree.md), allowing for more tabs to be comfortably displayed.
+*   For the horizontal layout, the tabs will be placed at the top in full-width, above the [note tree](Note Tree.md), allowing for more tabs to be comfortably displayed.
 
 ## Interaction
 

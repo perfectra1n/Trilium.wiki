@@ -1,5 +1,5 @@
 # "New Task" launcher button
-In this example we are going to extend the functionality of <a class="reference-link" href="../../Advanced%20Usage/Advanced%20Showcases/Task%20Manager.md">Task Manager</a> showcase (which comes by default with Trilium) by adding a button in the <a class="reference-link" href="../../Basic%20Concepts%20and%20Features/UI%20Elements/Launch%20Bar.md">Launch Bar</a>  (![](New%20Task%20launcher%20button_i.png)) to create a new task automatically and open it.
+In this example we are going to extend the functionality of <a class="reference-link" href="../../Advanced%20Usage/Advanced%20Showcases/Task%20Manager.md">Task Manager</a> showcase (which comes by default with Trilium) by adding a button in the <a class="reference-link" href="../../Basic%20Concepts%20and%20Features/UI%20Elements/Launch%20Bar.md">Launch Bar</a>  (![](New Task launcher button_i.png)) to create a new task automatically and open it.
 
 ## Creating the note
 
@@ -30,7 +30,7 @@ api.addButtonToToolbar({
 
 ## Testing the functionality
 
-Since we set the script to be run on start-up, all we need to do is to [refresh the application](../../Troubleshooting/Refreshing%20the%20application.md).
+Since we set the script to be run on start-up, all we need to do is to [refresh the application](../../Troubleshooting/Refreshing the application.md).
 
 ## Understanding how the script works
 

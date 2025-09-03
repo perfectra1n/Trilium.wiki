@@ -23,7 +23,7 @@ The contextual menu can operate:
 *   **Hoist note**
     *   Will focus the note tree on this note. See <a class="reference-link" href="../../Navigation/Note%20Hoisting.md">Note Hoisting</a> for more information.
 *   **Insert note after**
-    *   Allows easy creation of a note with a specified [note type](../../../Note%20Types.md).
+    *   Allows easy creation of a note with a specified [note type](../../../Note Types.md).
     *   <a class="reference-link" href="../../../Advanced%20Usage/Templates.md">Templates</a> will also be present (if any) at the end of the list.
     *   The note will be added on the same level of hierarchy as the note selected.
 *   **Insert child note**
@@ -47,7 +47,7 @@ The contextual menu can operate:
 *   **Move to…**
     *   Will display a modal to specify where to move the desired notes.
 *   **Clone to…**
-    *   Will display a modal to specify where to [clone](../../Notes/Cloning%20Notes.md) the desired notes.
+    *   Will display a modal to specify where to [clone](../../Notes/Cloning Notes.md) the desired notes.
 *   **Duplicate**
     *   Creates a copy of the note and its descendants.
     *   This process is different from <a class="reference-link" href="../../Notes/Cloning%20Notes.md">Cloning Notes</a> since the duplicated note can be edited independently from the original.
@@ -58,9 +58,9 @@ The contextual menu can operate:
         *   _Delete also all clones_ to ensure that the note will be deleted everywhere if it has been placed into multiple locations (see <a class="reference-link" href="../../Notes/Cloning%20Notes.md">Cloning Notes</a>).
         *   _Erase notes permanently_ will ensure that the note cannot be recovered from <a class="reference-link" href="../Recent%20Changes.md">Recent Changes</a>.
 *   **Import into note**
-    *   Opens the [import](../../Import%20%26%20Export) dialog and places the imported notes as child notes of the selected one.
+    *   Opens the [import](../../Import & Export) dialog and places the imported notes as child notes of the selected one.
 *   **Export**
-    *   Opens the [export](../../Import%20%26%20Export) dialog for the selected notes.
+    *   Opens the [export](../../Import & Export) dialog for the selected notes.
 *   **Search in subtree**
     *   Opens a full <a class="reference-link" href="../../Navigation/Search.md">Search</a> with it preconfigured to only look into this note and its descendants (the _Ancestor_ field).
 
@@ -75,7 +75,7 @@ To access these options, first look for the _Advanced_ option in the contextual 
 *   **Apply bulk actions**
     *   Opens the <a class="reference-link" href="../../../Advanced%20Usage/Bulk%20Actions.md">Bulk Actions</a> dialog, to apply actions such as adding labels or moving notes to multiple notes at once (see <a class="reference-link" href="Multiple%20selection.md">Multiple selection</a>).
 *   **Edit branch prefix**
-    *   Opens a dialog to assign a name to be able to distinguish [clones](../../Notes/Cloning%20Notes.md), see <a class="reference-link" href="../../Notes/Cloning%20Notes/Branch%20prefix.md">Branch prefix</a> for more information.
+    *   Opens a dialog to assign a name to be able to distinguish [clones](../../Notes/Cloning Notes.md), see <a class="reference-link" href="../../Notes/Cloning%20Notes/Branch%20prefix.md">Branch prefix</a> for more information.
 *   **Convert to attachment**
     *   Converts the selected notes to <a class="reference-link" href="../../Notes/Attachments.md">Attachments</a> of their parent notes.
     *   This functional is most useful when dealing with image <a class="reference-link" href="../../../Note%20Types/File.md">File</a> notes that were imported from an external source or an older version of Trilium.

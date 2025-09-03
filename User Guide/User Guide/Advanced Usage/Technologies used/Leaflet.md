@@ -1,5 +1,5 @@
 # Leaflet
-Leaflet is the library behind [Geo map](../../Note%20Types/Collections/Geo%20Map%20View.md) notes.
+Leaflet is the library behind [Geo map](../../Note Types/Collections/Geo Map View.md) notes.
 
 ## Plugins
 

@@ -19,4 +19,4 @@ Technically we are using the KaTeX library which allows for a subset of the TeX 
 
 Math equations will be preserved when exporting to or importing from Markdown, surrounded by `\(` characters for inline math expressions, and `$\)` for display mode.
 
-If you notice any issue with the Markdown import/export for equations, feel free to [report](../../Troubleshooting/Reporting%20issues.md) it while providing the equation that causes issues.
+If you notice any issue with the Markdown import/export for equations, feel free to [report](../../Troubleshooting/Reporting issues.md) it while providing the equation that causes issues.

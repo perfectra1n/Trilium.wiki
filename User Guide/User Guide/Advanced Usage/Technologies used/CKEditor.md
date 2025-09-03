@@ -1,7 +1,7 @@
 # CKEditor
 ## Editor core
 
-The CKEditor is the WYSIWYG (standing for What You See Is What You Get) editor behind [Text](../../Note%20Types/Text.md) notes.
+The CKEditor is the WYSIWYG (standing for What You See Is What You Get) editor behind [Text](../../Note Types/Text.md) notes.
 
 Their website is [ckeditor.com](https://ckeditor.com/).
 
@@ -30,5 +30,5 @@ Apart from that, Trilium also has its own set of specific plugins such as:
 *   <a class="reference-link" href="../../Note%20Types/Text/Include%20Note.md">Include Note</a>
 *   Mentions, for linking pages.
 *   <a class="reference-link" href="../../Basic%20Concepts%20and%20Features/Import%20%26%20Export/Markdown.md">Markdown</a>
-*   [Reference links](../../Note%20Types/Text/Links.md)
-*   [Admonitions](../../Note%20Types/Text/Block%20quotes%20%26%20admonitions.md), we ended up creating our own plugin but [aarkue/ckeditor5-admonition](https://github.com/aarkue/ckeditor5-admonition) was a good inspiration (including the toolbar icon).
+*   [Reference links](../../Note Types/Text/Links.md)
+*   [Admonitions](../../Note Types/Text/Block quotes & admonitions.md), we ended up creating our own plugin but [aarkue/ckeditor5-admonition](https://github.com/aarkue/ckeditor5-admonition) was a good inspiration (including the toolbar icon).

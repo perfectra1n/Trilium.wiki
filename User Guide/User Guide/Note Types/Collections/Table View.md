@@ -9,7 +9,7 @@ The tabular structure is represented as such:
 
 *   Each child note is a row in the table.
 *   If child rows also have children, they will be displayed under an expander (nested notes).
-*   Each column is a [promoted attribute](../../Advanced%20Usage/Attributes/Promoted%20Attributes.md) that is defined on the Collection note.
+*   Each column is a [promoted attribute](../../Advanced Usage/Attributes/Promoted Attributes.md) that is defined on the Collection note.
     *   Actually, both promoted and unpromoted attributes are supported, but it's a requirement to use a label/relation definition.
     *   The promoted attributes are usually defined as inheritable in order to show up in the child notes, but it's not a requirement.
 *   If there are multiple attribute definitions with the same `name`, only one will be displayed.
@@ -29,7 +29,7 @@ Right click the <a class="reference-link" href="../../Basic%20Concepts%20and%20
 
 ### Adding columns
 
-Each column is a [promoted or unpromoted attribute](../../Advanced%20Usage/Attributes/Promoted%20Attributes.md) that is defined on the Collection note.
+Each column is a [promoted or unpromoted attribute](../../Advanced Usage/Attributes/Promoted Attributes.md) that is defined on the Collection note.
 
 To create a new column, either:
 

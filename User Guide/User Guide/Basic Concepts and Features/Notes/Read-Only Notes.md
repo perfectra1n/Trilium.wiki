@@ -24,14 +24,14 @@ If the _Editable_ section is missing from the ribbon, then the note type does no
 
 ### Manually setting the options
 
-Apart from using the ribbon as previously mentioned, it's also possible to use [labels](../../Advanced%20Usage/Attributes.md) to change the behavior:
+Apart from using the ribbon as previously mentioned, it's also possible to use [labels](../../Advanced Usage/Attributes.md) to change the behavior:
 
 *   To set as read-only, apply the `readOnly` label to the note.
 *   To disable automatic read-only (always editable), apply the `autoReadOnlyDisabled` label.
 
 ## Temporarily editing a read-only note
 
-When accessing a read-only note, it's possible to temporarily edit it by using the ![](Read-Only%20Notes_image.png) button in the <a class="reference-link" href="../UI%20Elements/Floating%20buttons.md">Floating buttons</a> area.
+When accessing a read-only note, it's possible to temporarily edit it by using the ![](Read-Only Notes_image.png) button in the <a class="reference-link" href="../UI%20Elements/Floating%20buttons.md">Floating buttons</a> area.
 
 When pressed, the note will become editable but will become read-only again after navigating to a different note.
 

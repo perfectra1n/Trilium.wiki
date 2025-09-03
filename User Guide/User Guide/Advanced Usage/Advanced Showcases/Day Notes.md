@@ -5,17 +5,17 @@ For this, Trilium provides a concept of "day note". Trilium semi-automatically g
 
 Select an existing day note, and the menubar contains a calendar widget. Select any day to create a note for that day. 
 
-![](1_Day%20Notes_image.png)
+![](1_Day Notes_image.png)
 
-This pattern works well also because of [Cloning Notes](../../Basic%20Concepts%20and%20Features/Notes/Cloning%20Notes.md) functionality - note can appear in multiple places in the note tree, so besides appearing under day note, it can also be categorized into other notes.
+This pattern works well also because of [Cloning Notes](../../Basic Concepts and Features/Notes/Cloning Notes.md) functionality - note can appear in multiple places in the note tree, so besides appearing under day note, it can also be categorized into other notes.
 
 ## Demo
 
-![](Day%20Notes_image.png)
+![](Day Notes_image.png)
 
-You can see the structure of day notes appearing under "Journal" note - there's a note for the whole year 2025, under it, you have "03 - March" which then contains "09 - Monday". This is our "day note" which contains some text in its content and also has some child notes (some of them are from [Task manager](Task%20Manager.md)).
+You can see the structure of day notes appearing under "Journal" note - there's a note for the whole year 2025, under it, you have "03 - March" which then contains "09 - Monday". This is our "day note" which contains some text in its content and also has some child notes (some of them are from [Task manager](Task Manager.md)).
 
-You can also notice how this day note has [promoted attribute](../Attributes/Promoted%20Attributes.md) "weight" where you can track your daily weight. This data is then used in [Weight tracker](Weight%20Tracker.md).
+You can also notice how this day note has [promoted attribute](../Attributes/Promoted Attributes.md) "weight" where you can track your daily weight. This data is then used in [Weight tracker](Weight Tracker.md).
 
 ## Week Note and Quarter Note
 
@@ -41,7 +41,7 @@ If you have been using Journal prior to version v0.93.0, the previous template p
 To transition to the new system:
 
 1.  Set up the new template pattern in the Calendar root note.
-2.  Use [Bulk Actions](../Bulk%20Actions.md) to remove `child:template` and `child:child:template` from all notes under the Journal (calendar root).
+2.  Use [Bulk Actions](../Bulk Actions.md) to remove `child:template` and `child:child:template` from all notes under the Journal (calendar root).
 3.  Ensure that all old template patterns are fully removed to prevent conflicts with the new setup.
 
 ## Naming pattern

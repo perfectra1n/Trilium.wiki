@@ -7,7 +7,7 @@ Render Note is used in <a class="reference-link" href="../Scripting.md">Scripti
 
 1.  Create a <a class="reference-link" href="Code.md">Code</a> note with the HTML language, with what needs to be displayed (for example `<p>Hello world.</p>`).
 2.  Create a <a class="reference-link" href="Render%20Note.md">Render Note</a>.
-3.  Assign the `renderNote` [relation](../Advanced%20Usage/Attributes.md) to point at the previously created code note.
+3.  Assign the `renderNote` [relation](../Advanced Usage/Attributes.md) to point at the previously created code note.
 
 ## Dynamic content
 
